@@ -1,0 +1,5 @@
+station_id,station_name,address,area,price_regular,timestamp,source_url
+3741d5c36385340f,DataFeed,,Manhattan,3.89,2026-12-01T09:37:28,https://www.gasbuddy.com/gasprices/new-york/manhattan
+f251c07bb0e66461,InfraredBrandon,,Manhattan,3.85,2026-12-01T09:37:28,https://www.gasbuddy.com/gasprices/new-york/manhattan
+338bdba92c65e1e6,Owner,,Manhattan,3.89,2026-12-01T09:37:28,https://www.gasbuddy.com/gasprices/new-york/manhattan
+da76feeeb316b634,bigred0550,,Manhattan,3.93,2026-12-01T09:37:28,https://www.gasbuddy.com/gasprices/new-york/manhattan
