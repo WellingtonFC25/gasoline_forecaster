@@ -1,0 +1,4 @@
+station_id,station_name,address,area,price_regular,timestamp,source_url
+3741d5c36385340f,DataFeed,,Manhattan,3.99,2026-12-22T02:27:13,https://www.gasbuddy.com/gasprices/new-york/manhattan
+338bdba92c65e1e6,Owner,,Manhattan,3.49,2026-12-22T02:27:13,https://www.gasbuddy.com/gasprices/new-york/manhattan
+5d6bf95bcf426e3e,TGNYC,,Manhattan,3.75,2026-12-22T02:27:13,https://www.gasbuddy.com/gasprices/new-york/manhattan
